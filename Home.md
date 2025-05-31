@@ -47,6 +47,8 @@ https://archive.org/details/nisthandbookofma0000unse/page/n7/mode/2up
 
 [Дополнение к Справочнику NIST по математическим функциям](https://archive.org/details/B-001-038-574-ALL/B-001-038-574-06/page/n5/mode/2up)
 
+![image](https://github.com/user-attachments/assets/3b863fc4-73cc-482a-9354-f78ac1b8166a)
+
 https://dn790002.ca.archive.org/0/items/handbookofmathem1964abra/handbookofmathem1964abra.pdf
 
 ![image](https://github.com/user-attachments/assets/e8334e58-02f8-4067-b1eb-ed4ae2a22ec5)
