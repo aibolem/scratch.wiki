@@ -39,9 +39,15 @@ https://math.nist.gov/~BMiller/LaTeXML/
 
 https://dlmf.nist.gov/
 
+https://archive.org/details/handbookofmathem1964abra/page/n21/mode/2up
+
+https://archive.org/details/nisthandbookofma0000unse/page/n7/mode/2up
+
 [NIST Handbook of Mathematical Functions](https://web.archive.org/web/20100620050537/http://www.cambridge.org/catalogue/catalogue.asp?isbn=9780521192255#contributors)
 
 [Дополнение к Справочнику NIST по математическим функциям](https://archive.org/details/B-001-038-574-ALL/B-001-038-574-06/page/n5/mode/2up)
+
+https://dn790002.ca.archive.org/0/items/handbookofmathem1964abra/handbookofmathem1964abra.pdf
 
 [![image](https://github.com/user-attachments/assets/e8334e58-02f8-4067-b1eb-ed4ae2a22ec5)
 
