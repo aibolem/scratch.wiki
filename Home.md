@@ -49,7 +49,7 @@ https://archive.org/details/nisthandbookofma0000unse/page/n7/mode/2up
 
 https://dn790002.ca.archive.org/0/items/handbookofmathem1964abra/handbookofmathem1964abra.pdf
 
-[![image](https://github.com/user-attachments/assets/e8334e58-02f8-4067-b1eb-ed4ae2a22ec5)
+![image](https://github.com/user-attachments/assets/e8334e58-02f8-4067-b1eb-ed4ae2a22ec5)
 
 
 [Предисловие](https://dlmf.nist.gov/front/foreword
