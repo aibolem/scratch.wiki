@@ -1,5 +1,10 @@
-[Welcome to the scratch wiki!
-](https://github.com/aibolem/scratch/wiki/Home)
+[Welcome to the scratch wiki!](https://github.com/aibolem/scratch/wiki/Home)
+
+https://github.com/skeeto/scratch/blob/master/misc/casefold.c
+
+https://github.com/aibolem/scratch/blob/master/misc/casefold.c
+
+https://nullprogram.com/toys/
 
 
 # Personal scratch code
